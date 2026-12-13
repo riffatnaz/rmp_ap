@@ -16,7 +16,7 @@ from groq import Groq
 
 st.set_page_config(
     page_title="AI Learning Roadmap Generator",
-    page_icon="🎓",
+    #page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -581,5 +581,5 @@ else:
 st.divider()
 st.caption(
     "Prototype version · Roadmaps exist in the active app session only. "
-    "Database-backed accounts and progress tracking can be added in a later version."
+    "Database-backed accounts and progress tracking will be added in a later version."
 )
