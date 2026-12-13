@@ -465,7 +465,7 @@ def roadmap_to_markdown(roadmap: dict[str, Any]) -> str:
 st.markdown(
     """
     <div class="hero">
-      <h1>PLAN TO LEARN</h1>
+      <h1>PARHNA TOU PARAY GA!</h1>
       <p class="muted">
         Turn your learning goal into a structured, practical plan tailored to
         your current knowledge, available time, and target duration.
@@ -571,7 +571,7 @@ else:
         st.write("Enter the skill, your current level, target duration, and weekly study time.")
     with col2:
         st.markdown("#### 2. Generate a plan")
-        st.write("Groq creates a structured roadmap with phases, topics, exercises, and resources.")
+        st.write("Get a structured roadmap with phases, topics, exercises, and resources.")
     with col3:
         st.markdown("#### 3. Start learning")
         st.write("Follow the weekly plan and use the milestones to review your progress.")
