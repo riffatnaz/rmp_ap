@@ -15,7 +15,7 @@ from groq import Groq
 # -------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="AI Learning Roadmap Generator",
+    page_title="Skill Learning Roadmap Generator",
     layout="wide",
     initial_sidebar_state="expanded",
 )
