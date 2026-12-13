@@ -523,8 +523,8 @@ with st.sidebar:
             use_container_width=True,
         )
 
-    st.caption("Your API key is read securely from Streamlit Secrets.")
-    st.caption("This initial version does not save roadmaps or track completion.")
+    #st.caption("Your API key is read securely from Streamlit Secrets.")
+    #st.caption("This initial version does not save roadmaps or track completion.")
 
 if "roadmap" not in st.session_state:
     st.session_state.roadmap = None
